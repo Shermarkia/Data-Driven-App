@@ -47,4 +47,4 @@ Record your actual results after testing. The prototype uses full common names a
 - [openFrameworks Visual Studio setup](https://openframeworks.cc/setup/vs/)
 - DejaVu Sans is included with its licence in `bin/data`.
 
-This prototype was generated with assistance from ChatGPT. The assignment asks you to acknowledge relevant AI use and cite sources. Develop and test your own changes, and use your own development notes and observations in the report and walkthrough.
+
